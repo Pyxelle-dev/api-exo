@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Mini-dashboard : Pokémon • Météo • GIF</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>Mini-dashboard : Pokémon • Météo • GIF</h1>
+
+      <!-- POKÉMON -->
+      <section class="card" aria-labelledby="h-pokemon">
+        <h2 id="h-pokemon">Pokémon</h2>
+        <div class="row">
+          <input id="poke-input" type="text" placeholder="ex. pikachu" />
+          <button id="poke-btn">Chercher</button>
+        </div>
+        <p id="poke-status" class="status" aria-live="polite"></p>
+        <div id="poke-result" class="result"></div>
+      </section>
+
+      <!-- METEO -->
+      <section class="card" aria-labelledby="h-meteo">
+        <h2 id="h-meteo">Météo (température)</h2>
+        <div class="row">
+          <input id="city-input" type="text" placeholder="ex. Paris" />
+          <button id="weather-btn">Obtenir</button>
+        </div>
+        <p id="weather-status" class="status" aria-live="polite"></p>
+        <div id="weather-result" class="result"></div>
+      </section>
+
+      <!-- GIF -->
+      <section class="card" aria-labelledby="h-gif">
+        <h2 id="h-gif">GIF aléatoire</h2>
+        <button id="gif-btn">Nouveau GIF</button>
+        <p id="gif-status" class="status" aria-live="polite"></p>
+        <div class="gif-wrap">
+          <img id="gif-img" alt="GIF aléatoire" />
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
